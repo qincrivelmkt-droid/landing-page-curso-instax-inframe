@@ -430,7 +430,7 @@ footer a.zap{color:var(--gold2);font-weight:700}
 .bf-preco small{color:var(--muted);font-size:.92rem}
 .bf-preco .bf-12x{margin-top:8px;padding:8px 16px;border:1px solid rgba(235,203,132,.55);border-radius:40px;background:rgba(201,161,90,.12);color:var(--cream);font-size:clamp(1rem,3.4vw,1.15rem)}
 .bf-preco .bf-12x b{color:#F6E3B4;font-size:1.25em;font-weight:800}
-.bf-cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:560px;margin:18px auto 0}
+.bf-cd{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:440px;margin:18px auto 0}
 .bf-cd div{background:linear-gradient(180deg,#3A0B08,#1C0503);border:1px solid #FF4D3D;border-radius:14px;padding:12px 4px 9px;box-shadow:0 0 22px rgba(255,59,43,.45),inset 0 0 18px rgba(255,77,61,.25);animation:bfcd 2s ease-in-out infinite}
 .bf-cd b{display:block;font-family:'Fraunces',Georgia,serif;font-variant-numeric:tabular-nums;font-size:clamp(2rem,9vw,3.6rem);font-weight:600;line-height:1;color:#fff;text-shadow:0 0 12px rgba(255,77,61,.9)}
 .bf-cd small{display:block;margin-top:6px;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:#FF9C90;font-weight:800}
@@ -493,7 +493,7 @@ footer a.zap{color:var(--gold2);font-weight:700}
 .mbar .p .bf-cdm{color:#FF6A5C;font-variant-numeric:tabular-nums;font-weight:800}
 @media(max-width:480px){.ocard .bf-top{letter-spacing:.1em;font-size:.76rem}.bf-excl{letter-spacing:.14em;font-size:.62rem;padding:7px 14px}.bf-dez{white-space:nowrap;font-size:.98rem;padding:11px 16px 12px}}
 /* aumento para R$ 397 em 01/01/2027: [data-up] aparece do fim da Black até a virada do ano */
-[data-up][hidden]{display:none!important}
+[data-up][hidden],.bf-on [data-up]{display:none!important}
 .up-fita{position:relative;z-index:61;background:#120E09;border-bottom:1px solid rgba(201,161,90,.4);color:var(--cream);text-align:center;font-size:.86rem;line-height:1.4;padding:10px 16px}
 .up-fita b{color:var(--gold2)}
 .up-cd{display:inline-block;margin-left:6px;font-variant-numeric:tabular-nums;font-weight:800;color:#F6E3B4;white-space:nowrap}
@@ -513,7 +513,7 @@ footer a.zap{color:var(--gold2);font-weight:700}
 </head>
 <body>
 
-<div class="bf-fita" data-bf hidden aria-label="Black Friday Inframe: R$ 100 de desconto no Método Inframe Guestbook, até 18/11 às 22h."><div class="rolo" aria-hidden="true"><span>Black Friday Inframe</span><span>✦ R$ 100 OFF</span><span>✦ cupom BLACKINFRAME</span><span>✦ até 18/11 às 22h</span><span>Black Friday Inframe</span><span>✦ R$ 100 OFF</span><span>✦ cupom BLACKINFRAME</span><span>✦ até 18/11 às 22h</span><span>Black Friday Inframe</span><span>✦ R$ 100 OFF</span><span>✦ cupom BLACKINFRAME</span><span>✦ até 18/11 às 22h</span><span>Black Friday Inframe</span><span>✦ R$ 100 OFF</span><span>✦ cupom BLACKINFRAME</span><span>✦ até 18/11 às 22h</span></div></div>
+<div class="bf-fita" data-bf hidden aria-label="Black 27/11: R$ 50 de desconto no Método Inframe Guestbook, só hoje até 23h59."><div class="rolo" aria-hidden="true"><span>Black 27/11</span><span>✦ R$ 50 OFF</span><span>✦ cupom 27DO11</span><span>✦ só hoje até 23h59</span><span>Black 27/11</span><span>✦ R$ 50 OFF</span><span>✦ cupom 27DO11</span><span>✦ só hoje até 23h59</span><span>Black 27/11</span><span>✦ R$ 50 OFF</span><span>✦ cupom 27DO11</span><span>✦ só hoje até 23h59</span><span>Black 27/11</span><span>✦ R$ 50 OFF</span><span>✦ cupom 27DO11</span><span>✦ só hoje até 23h59</span></div></div>
 
 <div class="up-fita" data-up hidden>O Método cresceu para <b>10 módulos e 49 aulas</b>. A partir de 1º de janeiro de 2027, o valor passa para <b>R$ 397</b>.<span class="up-cd">Faltam <span data-upcd>--</span></span></div>
 
@@ -530,18 +530,18 @@ footer a.zap{color:var(--gold2);font-weight:700}
   <div class="bf-raios" aria-hidden="true"></div>
   <div class="bf-pts" id="bfPts" aria-hidden="true"></div>
   <div class="bf-in">
-    <span class="bf-excl">Black Inframe · até 18/11 às 22h</span>
-    <h2 style="margin:0"><span class="bf-black">BLACK</span><span class="bf-friday">Friday</span></h2>
-    <div class="bf-oferta"><b>R$ 100 OFF</b> <i>no</i> Método Inframe&nbsp;Guestbook</div>
-    <p class="bf-plano">com o cupom BLACKINFRAME, até 18/11 às 22h</p>
-    <div class="bf-preco"><div class="bf-de"><s>R$ 297</s><span class="bf-off">− R$ 100</span></div><span class="to"><b>R$ 196,02</b> <span class="qtd">à vista</span></span><small class="bf-12x">ou <b>12x de R$ 20,27</b> no cartão</small></div>
+    <span class="bf-excl">Black 27/11 · só hoje até 23h59</span>
+    <h2 style="margin:0"><span class="bf-black">BLACK</span><span class="bf-friday">Friday · 27/11</span></h2>
+    <div class="bf-oferta"><b>R$ 50 OFF</b> <i>no</i> Método Inframe&nbsp;Guestbook</div>
+    <p class="bf-plano">com o cupom 27DO11, só hoje até 23h59</p>
+    <div class="bf-preco"><div class="bf-de"><s>R$ 297</s><span class="bf-off">− R$ 50</span></div><span class="to"><b>R$ 247</b> <span class="qtd">à vista</span></span><small class="bf-12x">ou em até <b>12x</b> no cartão</small></div>
     <p class="bf-up">Em janeiro de 2027 o Método passa a custar <b>R$ 397</b>.</p>
-    <div class="bf-cdtit"><span class="dotpulse"></span>A Black termina em</div>
-    <div class="bf-cd" aria-label="Tempo restante da Black Friday"><div><b data-d>07</b><small>dias</small></div><div><b data-h>00</b><small>horas</small></div><div><b data-m>00</b><small>min</small></div><div><b data-s>00</b><small>seg</small></div></div>
-    <div class="bf-coupon"><span>Cupom <b>BLACKINFRAME</b></span><button type="button" class="bf-copy">Copiar cupom</button></div>
-    <a href="https://pay.kiwify.com.br/auJqmnG" class="btn bf-btn">Quero meus R$ 100 OFF <span class="ar">→</span></a>
+    <div class="bf-cdtit"><span class="dotpulse"></span>A oferta termina em</div>
+    <div class="bf-cd" aria-label="Tempo restante da Black Friday"><div><b data-h>00</b><small>horas</small></div><div><b data-m>00</b><small>min</small></div><div><b data-s>00</b><small>seg</small></div></div>
+    <div class="bf-coupon"><span>Cupom <b>27DO11</b></span><button type="button" class="bf-copy">Copiar cupom</button></div>
+    <a href="https://pay.kiwify.com.br/auJqmnG" class="btn bf-btn">Quero meus R$ 50 OFF <span class="ar">→</span></a>
     <div><a href="#oferta" class="bf-ver">Ver tudo o que vem no curso</a></div>
-    <p class="bf-nota">O desconto já entra pelo botão. Se não aparecer, digite o cupom BLACKINFRAME no checkout. Válido até 18/11 às 22h, horário de Brasília.</p>
+    <p class="bf-nota">O desconto já entra pelo botão. Se não aparecer, digite o cupom 27DO11 no checkout. Válido só hoje, 27/11, até 23h59, horário de Brasília.</p>
   </div>
 </section>
 
@@ -675,7 +675,7 @@ footer a.zap{color:var(--gold2);font-weight:700}
       <div class="dq-nav"><span class="dq-cont" id="dqcont"></span><div class="dq-dots" id="dqdots"></div><span class="dq-dica" id="dqdica">Arraste ou toque na seta para ver mais <b>→</b></span></div>
     </div>
   </div>
-  <div class="center" data-bf hidden style="margin-top:34px;padding:0 22px"><a href="https://pay.kiwify.com.br/auJqmnG" class="btn">Quero meus R$ 100 OFF <span class="ar">→</span></a></div>
+  <div class="center" data-bf hidden style="margin-top:34px;padding:0 22px"><a href="https://pay.kiwify.com.br/auJqmnG" class="btn">Quero meus R$ 50 OFF <span class="ar">→</span></a></div>
 </section>
 
 <section class="sec" style="background:var(--bg)">
@@ -707,7 +707,7 @@ footer a.zap{color:var(--gold2);font-weight:700}
       <div class="b"><span class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-7M2 7h20v5H2zM12 22V7M12 7S12 3 9 3a2 2 0 0 0 0 4zM12 7s0-4 3-4a2 2 0 0 1 0 4z"/></svg></span><div><h4>Fature na rua e com marcas</h4><p>Eventos públicos, casamentos e ativação de marca para empresas.</p></div></div>
     </div>
   </div>
-  <div class="center" data-bf hidden style="margin-top:34px;padding:0 22px"><a href="https://pay.kiwify.com.br/auJqmnG" class="btn">Quero meus R$ 100 OFF <span class="ar">→</span></a></div>
+  <div class="center" data-bf hidden style="margin-top:34px;padding:0 22px"><a href="https://pay.kiwify.com.br/auJqmnG" class="btn">Quero meus R$ 50 OFF <span class="ar">→</span></a></div>
 </section>
 
 <section class="creators sec">
@@ -807,7 +807,7 @@ footer a.zap{color:var(--gold2);font-weight:700}
           <div class="bf-pl"><div class="n rs">R$ 100</div><b>de desconto para todos</b><small>quem comprar com o cupom BLACKINFRAME até 11/11 às 20h</small></div>
           <div class="bf-pl top10"><span class="tag">10 primeiros</span><div class="n">1</div><b>mentoria individual com a Manu</b><small>para os 10 primeiros compradores, pela ordem de pagamento aprovado</small></div>
         </div>
-        <a href="https://pay.kiwify.com.br/auJqmnG" class="btn bf-btn">Quero meus R$ 100 OFF <span class="ar">→</span></a>
+        <a href="https://pay.kiwify.com.br/auJqmnG" class="btn bf-btn">Quero meus R$ 50 OFF <span class="ar">→</span></a>
       </div>
     </div>
   </div>
@@ -821,10 +821,10 @@ footer a.zap{color:var(--gold2);font-weight:700}
     </div>
     <div class="ocard reveal">
       <div class="top" data-bf-off>Acesso imediato</div>
-      <div class="top bf-top" data-bf hidden>Black Friday · até 18/11 às 22h</div>
+      <div class="top bf-top" data-bf hidden>Black 27/11 · só hoje até 23h59</div>
       <div class="in">
         <ul class="stack">
-          <li class="bf-li" data-bf hidden><span class="ck">★</span><div class="tx"><b>R$ 100 de desconto no curso</b><small>com o cupom BLACKINFRAME, até 18/11 às 22h</small></div><span class="val bf-val">Black</span></li>
+          <li class="bf-li" data-bf hidden><span class="ck">★</span><div class="tx"><b>R$ 50 de desconto no curso</b><small>com o cupom 27DO11, só hoje até 23h59</small></div><span class="val bf-val">Black</span></li>
           <li><span class="ck">✓</span><div class="tx"><b>Curso completo, 49 aulas</b><small>10 módulos, do equipamento ao contrato assinado</small></div><span class="val" style="text-decoration:none">Incluso</span></li>
           <li><span class="ck">✓</span><div class="tx"><b>Acesso vitalício</b><small>entre quando quiser e assista quantas vezes precisar, sem prazo de expiração</small></div><span class="val">Incluso</span></li>
           <li><span class="ck">✓</span><div class="tx"><b>Bônus: PDF Como montar seu guestbook</b><small>material de apoio para consultar sempre</small></div><span class="val">Brinde</span></li>
@@ -835,11 +835,11 @@ footer a.zap{color:var(--gold2);font-weight:700}
         </ul>
         <div class="pb">
           <div data-bf hidden>
-            <div class="bf-preco"><div class="bf-de"><s>R$ 297</s><span class="bf-off">− R$ 100</span></div><span class="to"><b>R$ 196,02</b> <span class="qtd">à vista</span></span><small class="bf-12x">ou <b>12x de R$ 20,27</b> no cartão, com o cupom</small></div>
+            <div class="bf-preco"><div class="bf-de"><s>R$ 297</s><span class="bf-off">− R$ 50</span></div><span class="to"><b>R$ 247</b> <span class="qtd">à vista</span></span><small class="bf-12x">ou em até <b>12x</b> no cartão, com o cupom</small></div>
             <p class="bf-up">Em janeiro de 2027 o Método passa a custar <b>R$ 397</b>.</p>
-            <div class="bf-cdtit"><span class="dotpulse"></span>A Black termina em</div>
-            <div class="bf-cd" aria-label="Tempo restante da Black Friday"><div><b data-d>07</b><small>dias</small></div><div><b data-h>00</b><small>horas</small></div><div><b data-m>00</b><small>min</small></div><div><b data-s>00</b><small>seg</small></div></div>
-            <div class="bf-coupon"><span>Cupom <b>BLACKINFRAME</b> · R$ 100 OFF</span><button type="button" class="bf-copy">Copiar cupom</button></div>
+            <div class="bf-cdtit"><span class="dotpulse"></span>A oferta termina em</div>
+            <div class="bf-cd" aria-label="Tempo restante da Black Friday"><div><b data-h>00</b><small>horas</small></div><div><b data-m>00</b><small>min</small></div><div><b data-s>00</b><small>seg</small></div></div>
+            <div class="bf-coupon"><span>Cupom <b>27DO11</b> · R$ 50 OFF</span><button type="button" class="bf-copy">Copiar cupom</button></div>
           </div>
           <div class="big" data-bf-off><span class="qtd">12x</span> <b>R$ 30,72</b></div>
           <div class="cashline" data-bf-off>ou R$ 297,00 à vista</div>
@@ -875,7 +875,7 @@ footer a.zap{color:var(--gold2);font-weight:700}
       <div class="ai"><button class="aq">Já trabalho com eventos. Vale a pena?<span class="pl">+</span></button><div class="aa"><p>Vale. Além do operacional, o método aprofunda precificação, posicionamento premium e captação de clientes, que é onde a maioria trava para escalar.</p></div></div>
       <div class="ai"><button class="aq">Como recebo o acesso ao curso?<span class="pl">+</span></button><div class="aa"><p>Assim que o pagamento é confirmado, o acesso é liberado na hora pela Kiwify. Você recebe o login por e-mail e já pode começar a assistir.</p></div></div>
       <div class="ai"><button class="aq">Tem suporte se eu travar?<span class="pl">+</span></button><div class="aa"><p>Tem. Você conta com suporte em horário comercial e com o grupo no WhatsApp, onde a comunidade e a gente trocamos experiências todos os dias.</p></div></div>
-      <div class="ai"><button class="aq">Quais as formas de pagamento?<span class="pl">+</span></button><div class="aa"><p>Cartão de crédito em até 12x, Pix ou boleto. À vista sai por <span data-bf-off>R$ 297,00</span><span data-bf hidden>R$ 196,02 com o cupom BLACKINFRAME (R$ 100 de desconto), válido até 18/11 às 22h</span>.</p></div></div>
+      <div class="ai"><button class="aq">Quais as formas de pagamento?<span class="pl">+</span></button><div class="aa"><p>Cartão de crédito em até 12x, Pix ou boleto. À vista sai por <span data-bf-off>R$ 297,00</span><span data-bf hidden>R$ 247 com o cupom 27DO11 (R$ 50 de desconto), válido só hoje, 27/11, até 23h59</span>.</p></div></div>
     </div>
   </div>
 </section>
@@ -885,9 +885,9 @@ footer a.zap{color:var(--gold2);font-weight:700}
     <span class="eyebrow c">Sua vez</span>
     <h2 class="h" style="margin-top:16px">Enquanto você pensa, alguém na sua cidade já está <span class="gold">fechando o próximo evento</span></h2>
     <p class="lead center" style="margin:0 auto 18px">O método já está pronto e liberado. O primeiro passo é seu.</p>
-    <div class="bf-final" data-bf hidden>Os R$ 100 OFF terminam em <b data-cdtxt>--</b></div>
+    <div class="bf-final" data-bf hidden>Os R$ 50 OFF terminam em <b data-cdtxt>--</b></div>
     <a href="https://pay.kiwify.com.br/auJqmnG" class="btn" data-bf-txt>Quero começar agora <span class="ar">→</span></a>
-    <div class="micro c" style="justify-content:center"><span>✓ <b>Acesso imediato</b></span><span>✓ <b>Acesso vitalício</b></span><span data-bf-off>✓ <b>12x de R$ 30,72</b></span><span data-bf hidden>✓ <b>12x de R$ 20,27 com o cupom</b></span><span>✓ <b>Garantia de 7 dias</b></span></div>
+    <div class="micro c" style="justify-content:center"><span>✓ <b>Acesso imediato</b></span><span>✓ <b>Acesso vitalício</b></span><span data-bf-off>✓ <b>12x de R$ 30,72</b></span><span data-bf hidden>✓ <b>Até 12x no cartão</b></span><span>✓ <b>Garantia de 7 dias</b></span></div>
     <div class="ps"><b>P.S.</b> Você vai ter em mãos o mesmo passo a passo que a gente usa na Inframe, do primeiro equipamento ao contrato assinado. A diferença entre quem só olha e quem começa é ter o método na mão. Ele está aqui, com 7 dias de garantia. O risco é todo nosso.</div>
   </div>
 </section>
@@ -989,7 +989,7 @@ wireVideo('hookVideo','vover-hook');
 
 document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(btn){
   btn.addEventListener('click',function(){
-    if(typeof fbq==='function'){fbq('track','InitiateCheckout',{content_name:'Método Inframe Guestbook',value:(window.BF_ON?196.02:297.00),currency:'BRL'});}
+    if(typeof fbq==='function'){fbq('track','InitiateCheckout',{content_name:'Método Inframe Guestbook',value:(window.BF_ON?247.00:297.00),currency:'BRL'});}
   });
 });
 
@@ -1037,9 +1037,9 @@ document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(btn){
   vai(0);
 })();
 
-// Black Friday Inframe, fase do Instagram (R$ 100 OFF, 11/11 20h a 18/11 22h, estendida): prazo real, igual para todo mundo; no fim tudo volta ao normal sozinho
+// Black 27/11 (R$ 50 OFF, cupom 27DO11, 27/11 00h a 28/11 00h): prazo real, igual para todo mundo; no fim tudo volta ao normal sozinho
 (function(){
-  var START=new Date('2026-11-09T19:00:00-03:00').getTime(),END=new Date('2026-11-18T22:00:00-03:00').getTime(),CUPOM='BLACKINFRAME';
+  var START=new Date('2026-11-27T00:00:00-03:00').getTime(),END=new Date('2026-11-28T00:00:00-03:00').getTime(),CUPOM='27DO11';
   var on=document.querySelectorAll('[data-bf]'),off=document.querySelectorAll('[data-bf-off]');
   var mbarP=document.querySelector('#mbar .p'),mbarOrig=mbarP?mbarP.innerHTML:'',ativo=null,montou=false,t;
   function pad(n){return n<10?'0'+n:''+n;}
@@ -1066,7 +1066,7 @@ document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(btn){
     document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(a){
       var u=new URL(a.href);if(sim)u.searchParams.set('coupon',CUPOM);else u.searchParams.delete('coupon');a.href=u.toString();
     });
-    document.querySelectorAll('[data-bf-txt]').forEach(function(b){if(!b.dataset.orig)b.dataset.orig=b.innerHTML;b.innerHTML=sim?'Quero meus R$ 100 OFF <span class="ar">→</span>':b.dataset.orig;});
+    document.querySelectorAll('[data-bf-txt]').forEach(function(b){if(!b.dataset.orig)b.dataset.orig=b.innerHTML;b.innerHTML=sim?'Quero meus R$ 50 OFF <span class="ar">→</span>':b.dataset.orig;});
     if(sim)monta();
     if(!sim&&mbarP)mbarP.innerHTML=mbarOrig;
   }
@@ -1079,7 +1079,7 @@ document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function(btn){
     poe('[data-d]',pad(d));poe('[data-h]',pad(h));poe('[data-m]',pad(m));poe('[data-s]',pad(x));
     var txt=(d>0?d+'d ':'')+pad(h)+':'+pad(m)+':'+pad(x);
     poe('[data-cdtxt]',txt);
-    if(mbarP)mbarP.innerHTML='<b>R$ 100 OFF</b><small>Black termina em <span class="bf-cdm">'+txt+'</span></small>';
+    if(mbarP)mbarP.innerHTML='<b>R$ 50 OFF</b><small>Termina em <span class="bf-cdm">'+txt+'</span></small>';
   }
   t=setInterval(tick,1000);tick();
   document.querySelectorAll('.bf-copy').forEach(function(btn){
